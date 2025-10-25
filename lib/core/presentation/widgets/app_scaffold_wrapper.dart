@@ -15,7 +15,6 @@ class AppScaffoldWrapper extends StatelessWidget {
     return Scaffold(
       floatingActionButton: FloatingActionButton(
         shape: const CircleBorder(),
-        tooltip: 'Toggle theme',
         onPressed: themeCubit.toggleTheme,
         child: const Icon(Icons.brightness_6),
       ),
