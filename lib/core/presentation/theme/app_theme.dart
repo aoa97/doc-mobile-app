@@ -1,27 +1,26 @@
+import 'package:doc_app/core/presentation/theme/app_colors.dart';
 import 'package:flutter/material.dart';
 
 class AppTheme {
   static final light = ThemeData(
     brightness: Brightness.light,
-    colorScheme: ColorScheme.fromSeed(
-      seedColor: Colors.teal,
-      brightness: Brightness.light,
-    ),
-    useMaterial3: true,
-    textTheme: const TextTheme(
-      bodyMedium: TextStyle(fontSize: 16, color: Colors.black87),
+    primaryColor: AppColors.primarySwatch,
+    colorScheme: ColorScheme.light(
+      primary: AppColors.primarySwatch,
+      onPrimary: AppColors.light,
+      surface: AppColors.light,
+      onSurface: AppColors.dark,
     ),
   );
 
   static final dark = ThemeData(
     brightness: Brightness.dark,
-    colorScheme: ColorScheme.fromSeed(
-      seedColor: Colors.teal,
-      brightness: Brightness.dark,
-    ),
-    useMaterial3: true,
-    textTheme: const TextTheme(
-      bodyMedium: TextStyle(fontSize: 16, color: Colors.white),
+    primaryColor: AppColors.primarySwatch,
+    colorScheme: ColorScheme.dark(
+      primary: AppColors.primarySwatch,
+      onPrimary: AppColors.light,
+      surface: AppColors.dark,
+      onSurface: AppColors.light,
     ),
   );
 }
