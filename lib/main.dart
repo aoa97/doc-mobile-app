@@ -1,12 +1,7 @@
-import 'package:flutter/material.dart';
+import 'core/infrastructure/config/app_initializer.dart';
+import 'core/infrastructure/config/app_runner.dart';
 
-import 'app/doc_app.dart';
-import 'core/routing/app_router.dart';
-
-void main() {
-  runApp(
-    DocApp(
-      appRouter: AppRouter(),
-    ),
-  );
+void main() async {
+  await AppInitializer.setup();
+  AppRunner.run();
 }
