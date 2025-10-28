@@ -17,4 +17,6 @@ class AppColors {
   static const Color grey50 = Color(0xFFC2C2C2);
   static const Color grey30 = Color(0xFFEDEDED);
   static const Color light = Color(0xFFFFFFFF);
+  static const Color success = Color(0xFF22C55E);
+  static const Color error = Color(0xFFFF4C5E);
 }

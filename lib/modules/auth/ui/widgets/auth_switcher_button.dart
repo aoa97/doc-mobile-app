@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-import '../../../../../core/presentation/theme/app_text_styles.dart';
-import '../../../../../core/presentation/utils/extensions.dart';
+import '../../../../core/presentation/theme/app_text_styles.dart';
+import '../../../../core/presentation/utils/extensions.dart';
 
 class AuthSwitcherButton extends StatelessWidget {
   final String labelText;
