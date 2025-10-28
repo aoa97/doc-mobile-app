@@ -28,6 +28,12 @@ final class AppTextStyles {
     color: AppColors.body,
   );
 
+  static TextStyle get regular12 => TextStyle(
+    fontSize: 12.sp,
+    fontWeight: FontWeight.w400,
+    color: AppColors.body,
+  );
+
   static TextStyle get semiBold11 => TextStyle(
     fontSize: 11.sp,
     fontWeight: FontWeight.w600,
