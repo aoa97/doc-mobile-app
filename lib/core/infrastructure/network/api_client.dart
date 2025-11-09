@@ -4,13 +4,12 @@ import 'package:retrofit/retrofit.dart';
 import '../../../modules/auth/data/models/login_request_body.dart';
 import '../../../modules/auth/data/models/login_response.dart';
 import '../../../modules/auth/data/models/register_request_body.dart';
-import '../../presentation/utils/constants.dart';
 
 part 'api_client.g.dart';
 
-@RestApi(baseUrl: AppConstants.apiBaseUrl)
+@RestApi()
 abstract class ApiClient {
-  factory ApiClient(Dio dio, {String baseUrl}) = _ApiClient;
+  factory ApiClient(Dio dio, {String? baseUrl}) = _ApiClient;
 
   @POST('/auth/login')
   Future<LoginResponse> login(

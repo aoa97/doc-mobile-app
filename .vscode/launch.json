@@ -1,0 +1,45 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Flutter (Dev Free)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main_dev_free.dart",
+            "args": [
+                "--flavor",
+                "devFree"
+            ]
+        },
+        {
+            "name": "Flutter (Dev Premium)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main_dev_premium.dart",
+            "args": [
+                "--flavor",
+                "devPremium"
+            ]
+        },
+        {
+            "name": "Flutter (Prod Free)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main_prod_free.dart",
+            "args": [
+                "--flavor",
+                "prodFree"
+            ]
+        },
+        {
+            "name": "Flutter (Prod Premium)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main_prod_premium.dart",
+            "args": [
+                "--flavor",
+                "prodPremium"
+            ]
+        }
+    ]
+}

@@ -37,6 +37,28 @@ android {
             signingConfig = signingConfigs.getByName("debug")
         }
     }
+
+    flavorDimensions += listOf("env", "plan")
+    productFlavors {
+        create("dev") {
+            dimension = "env"
+            applicationIdSuffix = ".dev"
+            versionNameSuffix = "-dev"
+            resValue("string", "app_name", "Docdoc (Dev)")
+        }
+        create("prod") {
+            dimension = "env"
+            resValue("string", "app_name", "Docdoc")
+        }
+        create("free") {
+            dimension = "plan"
+            versionNameSuffix = "-free"
+        }
+        create("premium") {
+            dimension = "plan"
+            versionNameSuffix = "-premium"
+        }
+    }
 }
 
 flutter {

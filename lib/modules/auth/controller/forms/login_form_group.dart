@@ -11,5 +11,9 @@ class LoginFormGroup extends FormGroup {
 
   LoginFormGroup() : super({}) {
     addAll(group);
+    updateValue({
+      'email': 'ahmed8@example.com',
+      'password': '00000000',
+    });
   }
 }
