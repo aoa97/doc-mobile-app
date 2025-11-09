@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 
 import 'app_dialogs.dart';
 
+extension Theming on BuildContext {
+  ThemeData get theme => Theme.of(this);
+}
+
 extension Navigation on BuildContext {
   Future<dynamic> pushNamed(String routeName, {Object? arguments}) {
     return Navigator.of(this).pushNamed(routeName, arguments: arguments);
@@ -20,10 +24,6 @@ extension Navigation on BuildContext {
   }
 
   void pop() => Navigator.of(this).pop();
-}
-
-extension Theming on BuildContext {
-  ThemeData get theme => Theme.of(this);
 }
 
 extension Dialogs on BuildContext {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import '../../../home/ui/home_screen.dart';
+import '../../../../app/presentation/layouts/authenticated_shell.dart';
 import '../../controller/cubit/auth_cubit.dart';
 import '../../controller/cubit/auth_state.dart';
 import '../screen/login_screen.dart';
@@ -16,7 +16,7 @@ class AuthGate extends StatelessWidget {
     final authState = context.select((AuthCubit c) => c.state);
 
     return authState.maybeWhen(
-      authenticated: () => const HomeScreen(),
+      authenticated: () => AuthenticatedShell(),
       orElse: () => const LoginScreen(),
     );
   }
