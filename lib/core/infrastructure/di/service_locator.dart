@@ -6,6 +6,7 @@ import '../../../modules/auth/data/data_sources/auth_remote_data_source.dart';
 import '../../../modules/auth/data/repository/auth_repository.dart';
 import '../../presentation/routing/app_router.dart';
 import '../../presentation/theme/theme_cubit.dart';
+import '../config/app_config.dart';
 import '../local/secure_storage_facade.dart';
 import '../local/shared_prefs_facade.dart';
 import '../network/api_client.dart';
@@ -19,7 +20,7 @@ Future setupServiceLocator() async {
   sl.registerLazySingleton(() => ThemeCubit());
   sl.registerLazySingleton(SecureStorageFacade.create);
   sl.registerLazySingleton(DioFacade.create);
-  sl.registerLazySingleton<ApiClient>(() => ApiClient(sl<DioFacade>().dio));
+  sl.registerLazySingleton<ApiClient>(() => ApiClient(sl<DioFacade>().dio, baseUrl: AppConfig.apiBaseUrl));
   sl
     ..registerLazySingletonAsync(() async => await SharedPrefsFacade.create())
     ..isReady<SharedPrefsFacade>();
