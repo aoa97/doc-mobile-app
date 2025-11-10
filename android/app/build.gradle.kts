@@ -21,7 +21,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.doc_app"
+        applicationId = "com.example.docdoc"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
@@ -44,11 +44,11 @@ android {
             dimension = "env"
             applicationIdSuffix = ".dev"
             versionNameSuffix = "-dev"
-            resValue("string", "app_name", "Docdoc (Dev)")
+            resValue("string", "app_name", "DocDoc (Dev)")
         }
         create("prod") {
             dimension = "env"
-            resValue("string", "app_name", "Docdoc")
+            resValue("string", "app_name", "DocDoc")
         }
         create("free") {
             dimension = "plan"
