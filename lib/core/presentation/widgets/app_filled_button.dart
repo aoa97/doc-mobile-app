@@ -1,12 +1,15 @@
 import 'package:doc_app/core/presentation/theme/app_text_styles.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/widget_previews.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
+import 'preview_wrapper.dart';
 
 class AppFilledButton extends StatelessWidget {
   final VoidCallback? onPressed;
   final Widget child;
   final Size? size;
-  final Padding? padding;
+  final EdgeInsetsGeometry? padding;
 
   const AppFilledButton({
     super.key,
@@ -25,7 +28,7 @@ class AppFilledButton extends StatelessWidget {
         style: ButtonStyle(
           tapTargetSize: .shrinkWrap,
           shape: .all(RoundedRectangleBorder(borderRadius: .circular(16.r))),
-          padding: .all(.symmetric(vertical: 22.h)),
+          padding: .all(padding ?? .symmetric(vertical: 22.h)),
           fixedSize: .all(size),
           textStyle: .all(AppTextStyles.semiBold16),
         ),
@@ -33,4 +36,15 @@ class AppFilledButton extends StatelessWidget {
       ),
     );
   }
+}
+
+@Preview()
+Widget appFilledButtonPreview() {
+  return PreviewWrapper(
+    child: AppFilledButton(
+      onPressed: () {},
+      size: Size(200.w, 56.h),
+      child: const Text("Get Started"),
+    ),
+  );
 }
