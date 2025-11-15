@@ -23,11 +23,11 @@ class AppFilledButton extends StatelessWidget {
       child: FilledButton(
         onPressed: onPressed,
         style: ButtonStyle(
-          tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-          shape: WidgetStateProperty.all(RoundedRectangleBorder(borderRadius: BorderRadius.circular(16.r))),
-          padding: WidgetStateProperty.all(EdgeInsets.symmetric(vertical: 22.h)),
-          fixedSize: WidgetStateProperty.all(size),
-          textStyle: WidgetStateProperty.all(AppTextStyles.semiBold16),
+          tapTargetSize: .shrinkWrap,
+          shape: .all(RoundedRectangleBorder(borderRadius: .circular(16.r))),
+          padding: .all(.symmetric(vertical: 22.h)),
+          fixedSize: .all(size),
+          textStyle: .all(AppTextStyles.semiBold16),
         ),
         child: child,
       ),

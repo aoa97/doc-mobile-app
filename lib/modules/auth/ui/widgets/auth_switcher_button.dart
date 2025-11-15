@@ -26,13 +26,13 @@ class AuthSwitcherButton extends StatelessWidget {
         // recognizer: TapGestureRecognizer()..onTap = () {},
         children: [
           WidgetSpan(
-            alignment: PlaceholderAlignment.baseline,
-            baseline: TextBaseline.alphabetic,
+            alignment: .baseline,
+            baseline: .alphabetic,
             child: TextButton(
               style: TextButton.styleFrom(
-                padding: EdgeInsets.symmetric(horizontal: 4.w),
-                minimumSize: Size.zero,
-                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                padding: .symmetric(horizontal: 4.w),
+                minimumSize: .zero,
+                tapTargetSize: .shrinkWrap,
               ),
               onPressed: onSwitch,
               child: Text(

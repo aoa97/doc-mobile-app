@@ -39,7 +39,7 @@ class LoginForm extends HookWidget {
     return ReactiveForm(
       formGroup: loginForm,
       child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+        crossAxisAlignment: .start,
         children: [
           AppReactiveTextField(
             formControl: loginForm.email,
@@ -51,7 +51,7 @@ class LoginForm extends HookWidget {
             formControl: loginForm.password,
           ),
           AuthPasswordValidation(
-            margin: EdgeInsets.only(top: 16.h),
+            margin: .only(top: 16.h),
             passwordFormControl: loginForm.password,
           ),
           32.verticalSpace,

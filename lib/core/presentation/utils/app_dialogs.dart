@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 abstract class AppDialogs {
   static Future<void> showErrorDialog(
@@ -8,10 +9,10 @@ abstract class AppDialogs {
     return showDialog<void>(
       context: context,
       builder: (context) => AlertDialog(
-        icon: const Icon(
+        icon: Icon(
           Icons.error,
           color: Colors.red,
-          size: 32,
+          size: 32.r,
         ),
         title: const Text('Error'),
         content: Text(message),
@@ -38,17 +39,17 @@ abstract class AppDialogs {
           backgroundColor: Theme.of(context).colorScheme.surface,
           elevation: 2,
           content: Column(
-            mainAxisSize: MainAxisSize.min,
+            mainAxisSize: .min,
             children: [
               const Padding(
-                padding: EdgeInsets.all(12),
+                padding: .all(12),
                 child: CircularProgressIndicator(),
               ),
               if (message != null) ...[
-                const SizedBox(height: 16),
+                16.verticalSpace,
                 Text(
                   message,
-                  textAlign: TextAlign.center,
+                  textAlign: .center,
                   style: Theme.of(context).textTheme.bodyMedium,
                 ),
               ],

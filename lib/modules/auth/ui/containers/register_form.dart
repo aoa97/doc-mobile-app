@@ -49,7 +49,7 @@ class RegisterForm extends HookWidget {
       child: ReactiveForm(
         formGroup: registerForm,
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+          crossAxisAlignment: .start,
           children: [
             AppReactiveTextField(
               formControl: registerForm.name,
@@ -77,11 +77,11 @@ class RegisterForm extends HookWidget {
               formControl: registerForm.confirmPassword,
             ),
             AuthPasswordValidation(
-              margin: EdgeInsets.only(top: 16.h),
+              margin: .only(top: 16.h),
               passwordFormControl: registerForm.password,
             ),
             AuthPasswordValidation(
-              margin: EdgeInsets.only(top: 16.h),
+              margin: .only(top: 16.h),
               passwordFormControl: registerForm.confirmPassword,
             ),
             32.verticalSpace,

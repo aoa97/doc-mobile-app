@@ -42,20 +42,20 @@ class AppReactiveTextField<T> extends StatelessWidget {
       obscureText: isObsecureText ?? false,
       style: TextStyle(fontSize: 14.sp),
       decoration: InputDecoration(
-        contentPadding: EdgeInsets.symmetric(horizontal: 20.w, vertical: 17.h),
+        contentPadding: .symmetric(horizontal: 20.w, vertical: 17.h),
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16.r),
+          borderRadius: .circular(16.r),
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16.r),
+          borderRadius: .circular(16.r),
           borderSide: BorderSide(color: AppColors.grey30),
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16.r),
+          borderRadius: .circular(16.r),
           borderSide: BorderSide(color: AppColors.grey30),
         ),
         errorBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(16.r),
+          borderRadius: .circular(16.r),
           borderSide: const BorderSide(color: Colors.red),
         ),
         labelStyle: AppTextStyles.medium14,

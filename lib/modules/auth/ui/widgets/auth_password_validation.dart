@@ -29,7 +29,7 @@ class AuthPasswordValidation extends HookWidget {
     }, []);
 
     return AnimatedCrossFade(
-      crossFadeState: isFocused.value ? CrossFadeState.showSecond : CrossFadeState.showFirst,
+      crossFadeState: isFocused.value ? .showSecond : .showFirst,
       sizeCurve: Curves.easeInOutCubicEmphasized,
       duration: const Duration(milliseconds: 300),
       firstChild: const SizedBox.shrink(),
@@ -47,13 +47,13 @@ class AuthPasswordValidation extends HookWidget {
           ];
 
           return Padding(
-            padding: margin ?? EdgeInsets.zero,
+            padding: margin ?? .zero,
             child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+              crossAxisAlignment: .start,
               children: [
                 ...rules.map(
                   (r) => Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 2),
+                    padding: .symmetric(vertical: 2),
                     child: Text(
                       '• ${r.label}',
                       style: AppTextStyles.regular12.copyWith(

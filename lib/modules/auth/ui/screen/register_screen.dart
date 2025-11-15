@@ -28,9 +28,9 @@ class RegisterScreen extends StatelessWidget {
       child: Scaffold(
         body: SafeArea(
           child: SingleChildScrollView(
-            padding: EdgeInsets.fromLTRB(24.w, 50.h, 24.w, 24.h),
+            padding: .fromLTRB(24.w, 50.h, 24.w, 24.h),
             child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+              crossAxisAlignment: .stretch,
               children: [
                 Text(
                   'Create Account',
